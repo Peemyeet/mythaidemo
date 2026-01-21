@@ -1,0 +1,690 @@
+<html lang="th">
+
+  <head>
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าแรก</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme:
+        {
+          extend:
+          {
+            colors:
+            {
+              'marine': '#003d5c',
+              'marine-light': '#005780',
+              'marine-dark': '#002940',
+              'accent-yellow': '#fbbf24',
+              'accent-yellow-light': '#fcd34d',
+              'accent-yellow-dark': '#f59e0b',
+            },
+            fontFamily:
+            {
+              'sans': ['Prompt', 'Inter', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <script>
+      window.FontAwesomeConfig = {
+        autoReplaceSvg: 'nest'
+      };
+    </script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"
+      crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700;800&amp;display=swap"
+      rel="stylesheet">
+    <style>
+      ::-webkit-scrollbar
+      {
+        display: none;
+      }
+    </style>
+    <style data-grapesjs-styles="true">
+      *
+      {
+        box-sizing: border-box;
+      }
+
+      body
+      {
+        margin: 0;
+      }
+
+      ::-webkit-scrollbar
+      {
+        display: none;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-50 font-sans">
+    <header id="header" class="bg-white shadow-sm sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-6 py-4">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center space-x-12">
+            <div class="flex items-center space-x-2">
+              <div
+                class="w-10 h-10 bg-gradient-to-br from-marine to-marine-light rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-passport text-accent-yellow text-xl"></i>
+              </div><span class="text-2xl font-bold text-marine">MYTHAI24</span>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8"><a href="#"
+                class="text-marine font-medium hover:text-accent-yellow transition">หน้าแรก</a><a
+                href="#"
+                class="text-gray-600 hover:text-marine transition">บริการ</a><a
+                href="#"
+                class="text-gray-600 hover:text-marine transition">ประเทศ</a><a
+                href="#"
+                class="text-gray-600 hover:text-marine transition">เกี่ยวกับเรา</a>
+            </nav>
+          </div>
+          <div class="flex items-center space-x-4"><button
+              class="flex items-center space-x-2 text-gray-600 hover:text-marine"><i
+                class="fa-solid fa-globe"></i><span class="text-sm">TH</span><i
+                class="fa-solid fa-chevron-down text-xs"></i></button><button
+              class="text-marine font-medium hover:text-accent-yellow transition">เข้าสู่ระบบ</button><button
+              class="bg-accent-yellow text-marine px-6 py-2.5 rounded-lg font-semibold hover:bg-accent-yellow-dark transition">เริ่มต้นใช้งาน</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <section id="hero-section"
+      class="relative h-[600px] bg-gradient-to-br from-marine via-marine-light to-marine-dark overflow-hidden">
+      <div class="absolute inset-0 opacity-10">
+        <div
+          class="absolute top-20 left-20 w-64 h-64 bg-accent-yellow rounded-full blur-3xl">
+        </div>
+        <div
+          class="absolute bottom-20 right-20 w-96 h-96 bg-accent-yellow rounded-full blur-3xl">
+        </div>
+      </div>
+      <div
+        class="max-w-7xl mx-auto px-6 h-full flex items-center relative z-10">
+        <div class="grid grid-cols-2 gap-12 items-center w-full">
+          <div>
+            <div
+              class="inline-block bg-accent-yellow/20 text-accent-yellow px-4 py-2 rounded-full text-sm font-semibold mb-6">
+              <i
+                class="fa-solid fa-star mr-2"></i>ได้รับความไว้วางใจจากนักเดินทางกว่า
+              50,000+ คน
+            </div>
+            <h1 class="text-5xl font-bold text-white mb-6 leading-tight">
+              การเดินทางของคุณเริ่มต้นด้วยวีซ่าที่ถูกต้อง</h1>
+            <p class="text-xl text-gray-200 mb-8">บริการยื่นวีซ่าที่รวดเร็ว
+              เชื่อถือได้ และไร้กังวลสำหรับกว่า 150 ประเทศทั่วโลก
+              ให้เราจัดการเอกสารในขณะที่คุณวางแผนการผจญภัยของคุณ</p>
+            <div class="flex items-center space-x-4"><button
+                class="bg-accent-yellow text-marine px-8 py-4 rounded-lg font-bold text-lg hover:bg-accent-yellow-light transition shadow-lg">
+                สมัครเลย
+                <i class="fa-solid fa-arrow-right ml-2"></i></button><button
+                class="bg-white/10 backdrop-blur-sm text-white px-8 py-4 rounded-lg font-semibold border-2 border-white/30 hover:bg-white/20 transition"><i
+                  class="fa-solid fa-play mr-2"></i>ดูวิธีการทำงาน
+              </button></div>
+            <div class="flex items-center space-x-8 mt-12">
+              <div>
+                <div class="text-3xl font-bold text-accent-yellow">98%</div>
+                <div class="text-sm text-gray-300">อัตราความสำเร็จ</div>
+              </div>
+              <div class="w-px h-12 bg-white/20"></div>
+              <div>
+                <div class="text-3xl font-bold text-accent-yellow">24ชม.</div>
+                <div class="text-sm text-gray-300">เวลาดำเนินการ</div>
+              </div>
+              <div class="w-px h-12 bg-white/20"></div>
+              <div>
+                <div class="text-3xl font-bold text-accent-yellow">150+</div>
+                <div class="text-sm text-gray-300">ประเทศ</div>
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="relative z-10"><img
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/default-placeholder.png"
+                alt="professional Asian traveler holding Thai passport at modern airport terminal, bright and clean photography, hopeful expression"
+                class="w-full h-auto rounded-2xl shadow-2xl"></div>
+            <div
+              class="absolute -bottom-6 -right-6 w-72 h-72 bg-accent-yellow/20 rounded-3xl blur-2xl">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="search-section" class="relative -mt-16 z-20">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="bg-white rounded-2xl shadow-2xl p-8">
+          <h3 class="text-2xl font-bold text-marine mb-6 text-center">
+            ค้นหาข้อกำหนดวีซ่าของคุณ</h3>
+          <div class="grid grid-cols-4 gap-4">
+            <div class="relative"><label
+                class="block text-sm font-medium text-gray-700 mb-2">สัญชาติของคุณ</label>
+              <div class="relative"><i
+                  class="fa-solid fa-flag absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400"></i><select
+                  class="w-full pl-12 pr-4 py-3 border-2 border-gray-200 rounded-lg focus:border-accent-yellow focus:outline-none appearance-none">
+                  <option>เลือกประเทศ</option>
+                  <option>ไทย</option>
+                  <option>สหรัฐอเมริกา</option>
+                  <option>สหราชอาณาจักร</option>
+                </select></div>
+            </div>
+            <div class="relative"><label
+                class="block text-sm font-medium text-gray-700 mb-2">ปลายทาง</label>
+              <div class="relative"><i
+                  class="fa-solid fa-location-dot absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400"></i><select
+                  class="w-full pl-12 pr-4 py-3 border-2 border-gray-200 rounded-lg focus:border-accent-yellow focus:outline-none appearance-none">
+                  <option>เลือกประเทศ</option>
+                  <option>ญี่ปุ่น</option>
+                  <option>ออสเตรเลีย</option>
+                  <option>เยอรมนี</option>
+                </select></div>
+            </div>
+            <div class="relative"><label
+                class="block text-sm font-medium text-gray-700 mb-2">ประเภทวีซ่า</label>
+              <div class="relative"><i
+                  class="fa-solid fa-passport absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400"></i><select
+                  class="w-full pl-12 pr-4 py-3 border-2 border-gray-200 rounded-lg focus:border-accent-yellow focus:outline-none appearance-none">
+                  <option>ท่องเที่ยว</option>
+                  <option>ธุรกิจ</option>
+                  <option>นักเรียน</option>
+                </select></div>
+            </div>
+            <div class="flex items-end"><button
+                class="w-full bg-marine text-white py-3 rounded-lg font-semibold hover:bg-marine-light transition"><i
+                  class="fa-solid fa-search mr-2"></i>ค้นหา
+              </button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="services-section" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <div
+            class="inline-block bg-accent-yellow/10 text-accent-yellow px-4 py-2 rounded-full text-sm font-semibold mb-4">
+            บริการของเรา</div>
+          <h2 class="text-4xl font-bold text-marine mb-4">โซลูชั่นวีซ่าครบวงจร
+          </h2>
+          <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+            ตั้งแต่วีซ่าท่องเที่ยวไปจนถึงใบอนุญาตทำงาน
+            เราจัดการทุกประเภทของการยื่นวีซ่าด้วยความเชี่ยวชาญและใส่ใจ</p>
+        </div>
+        <div class="grid grid-cols-3 gap-8">
+          <div id="service-card-1"
+            class="bg-gradient-to-br from-gray-50 to-white p-8 rounded-2xl border-2 border-gray-100 hover:border-accent-yellow hover:shadow-xl transition group">
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-marine to-marine-light rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+              <i
+                class="fa-solid fa-plane-departure text-accent-yellow text-2xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-marine mb-3">วีซ่าท่องเที่ยว</h3>
+            <p class="text-gray-600 mb-6">สำรวจโลกได้อย่างง่ายดาย
+              เราดำเนินการวีซ่าท่องเที่ยวสำหรับการเดินทางพักผ่อน เยี่ยมครอบครัว
+              และวางแผนวันหยุด</p>
+            <ul class="space-y-2 mb-6">
+              <li class="flex items-center text-gray-700"><i
+                  class="fa-solid fa-check text-accent-yellow mr-2"></i><span
+                  class="text-sm">ดำเนินการรวดเร็ว (3-5 วัน)</span></li>
+              <li class="flex items-center text-gray-700"><i
+                  class="fa-solid fa-check text-accent-yellow mr-2"></i><span
+                  class="text-sm">ช่วยเหลือด้านเอกสาร</span></li>
+              <li class="flex items-center text-gray-700"><i
+                  class="fa-solid fa-check text-accent-yellow mr-2"></i><span
+                  class="text-sm">สนับสนุน 24/7</span></li>
+            </ul><button
+              class="text-marine font-semibold hover:text-accent-yellow transition">
+              เรียนรู้เพิ่มเติม <i
+                class="fa-solid fa-arrow-right ml-2"></i></button>
+          </div>
+          <div id="service-card-2"
+            class="bg-gradient-to-br from-marine to-marine-light p-8 rounded-2xl text-white hover:shadow-2xl transition group relative overflow-hidden">
+            <div
+              class="absolute top-0 right-0 w-32 h-32 bg-accent-yellow/20 rounded-full blur-2xl">
+            </div>
+            <div class="relative z-10">
+              <div
+                class="w-16 h-16 bg-accent-yellow rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                <i class="fa-solid fa-briefcase text-marine text-2xl"></i></div>
+              <h3 class="text-2xl font-bold mb-3">วีซ่าธุรกิจ</h3>
+              <p class="text-gray-200 mb-6">ขยายธุรกิจของคุณไปทั่วโลก
+                บริการพิเศษสำหรับการเดินทางเพื่อธุรกิจ การประชุม และการสัมมนา
+              </p>
+              <ul class="space-y-2 mb-6">
+                <li class="flex items-center"><i
+                    class="fa-solid fa-check text-accent-yellow mr-2"></i><span
+                    class="text-sm">ดำเนินการแบบเร่งด่วน</span></li>
+                <li class="flex items-center"><i
+                    class="fa-solid fa-check text-accent-yellow mr-2"></i><span
+                    class="text-sm">แพ็คเกจองค์กร</span></li>
+                <li class="flex items-center"><i
+                    class="fa-solid fa-check text-accent-yellow mr-2"></i><span
+                    class="text-sm">ผู้จัดการบัญชีเฉพาะ</span></li>
+              </ul><button
+                class="bg-accent-yellow text-marine px-6 py-2.5 rounded-lg font-semibold hover:bg-accent-yellow-light transition">
+                เริ่มต้น <i class="fa-solid fa-arrow-right ml-2"></i></button>
+            </div>
+          </div>
+          <div id="service-card-3"
+            class="bg-gradient-to-br from-gray-50 to-white p-8 rounded-2xl border-2 border-gray-100 hover:border-accent-yellow hover:shadow-xl transition group">
+            <div
+              class="w-16 h-16 bg-gradient-to-br from-marine to-marine-light rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition">
+              <i
+                class="fa-solid fa-graduation-cap text-accent-yellow text-2xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-marine mb-3">วีซ่านักเรียน</h3>
+            <p class="text-gray-600 mb-6">ศึกษาต่อในต่างประเทศ
+              สนับสนุนอย่างครบวงจรสำหรับการยื่นวีซ่านักเรียนและเอกสารประกอบ</p>
+            <ul class="space-y-2 mb-6">
+              <li class="flex items-center text-gray-700"><i
+                  class="fa-solid fa-check text-accent-yellow mr-2"></i><span
+                  class="text-sm">ประสานงานกับมหาวิทยาลัย</span></li>
+              <li class="flex items-center text-gray-700"><i
+                  class="fa-solid fa-check text-accent-yellow mr-2"></i><span
+                  class="text-sm">คำแนะนำทางการเงิน</span></li>
+              <li class="flex items-center text-gray-700"><i
+                  class="fa-solid fa-check text-accent-yellow mr-2"></i><span
+                  class="text-sm">เตรียมตัวสัมภาษณ์</span></li>
+            </ul><button
+              class="text-marine font-semibold hover:text-accent-yellow transition">
+              เรียนรู้เพิ่มเติม <i
+                class="fa-solid fa-arrow-right ml-2"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="how-it-works-section" class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <div
+            class="inline-block bg-accent-yellow/10 text-accent-yellow px-4 py-2 rounded-full text-sm font-semibold mb-4">
+            กระบวนการที่ง่าย</div>
+          <h2 class="text-4xl font-bold text-marine mb-4">รับวีซ่าของคุณใน 4
+            ขั้นตอนง่ายๆ</h2>
+          <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+            กระบวนการที่คล่องตัวของเราทำให้การยื่นวีซ่าง่ายและไร้ความกังวล</p>
+        </div>
+        <div class="grid grid-cols-4 gap-8">
+          <div id="step-1" class="text-center">
+            <div class="relative mb-6">
+              <div
+                class="w-20 h-20 bg-gradient-to-br from-marine to-marine-light rounded-full flex items-center justify-center mx-auto">
+                <i
+                  class="fa-solid fa-file-lines text-accent-yellow text-2xl"></i>
+              </div>
+              <div
+                class="absolute -top-2 -right-2 w-8 h-8 bg-accent-yellow rounded-full flex items-center justify-center text-marine font-bold text-sm">
+                1</div>
+            </div>
+            <h3 class="text-xl font-bold text-marine mb-3">เลือกบริการ</h3>
+            <p class="text-gray-600">
+              เลือกปลายทางและประเภทวีซ่าของคุณจากรายการที่ครอบคลุมของเรา</p>
+          </div>
+          <div id="step-2" class="text-center">
+            <div class="relative mb-6">
+              <div
+                class="w-20 h-20 bg-gradient-to-br from-marine to-marine-light rounded-full flex items-center justify-center mx-auto">
+                <i class="fa-solid fa-upload text-accent-yellow text-2xl"></i>
+              </div>
+              <div
+                class="absolute -top-2 -right-2 w-8 h-8 bg-accent-yellow rounded-full flex items-center justify-center text-marine font-bold text-sm">
+                2</div>
+            </div>
+            <h3 class="text-xl font-bold text-marine mb-3">อัปโหลดเอกสาร</h3>
+            <p class="text-gray-600">
+              ส่งเอกสารของคุณอย่างปลอดภัยผ่านแพลตฟอร์มที่เข้ารหัสของเรา</p>
+          </div>
+          <div id="step-3" class="text-center">
+            <div class="relative mb-6">
+              <div
+                class="w-20 h-20 bg-gradient-to-br from-marine to-marine-light rounded-full flex items-center justify-center mx-auto">
+                <i class="fa-solid fa-clock text-accent-yellow text-2xl"></i>
+              </div>
+              <div
+                class="absolute -top-2 -right-2 w-8 h-8 bg-accent-yellow rounded-full flex items-center justify-center text-marine font-bold text-sm">
+                3</div>
+            </div>
+            <h3 class="text-xl font-bold text-marine mb-3">เราดำเนินการ</h3>
+            <p class="text-gray-600">
+              ผู้เชี่ยวชาญของเราจัดการใบสมัครของคุณด้วยความใส่ใจและแม่นยำ</p>
+          </div>
+          <div id="step-4" class="text-center">
+            <div class="relative mb-6">
+              <div
+                class="w-20 h-20 bg-gradient-to-br from-marine to-marine-light rounded-full flex items-center justify-center mx-auto">
+                <i
+                  class="fa-solid fa-check-circle text-accent-yellow text-2xl"></i>
+              </div>
+              <div
+                class="absolute -top-2 -right-2 w-8 h-8 bg-accent-yellow rounded-full flex items-center justify-center text-marine font-bold text-sm">
+                4</div>
+            </div>
+            <h3 class="text-xl font-bold text-marine mb-3">ได้รับการอนุมัติ</h3>
+            <p class="text-gray-600">
+              รับวีซ่าของคุณและเริ่มต้นการเดินทางของคุณด้วยความมั่นใจ</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="popular-destinations-section" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex items-center justify-between mb-12">
+          <div>
+            <div
+              class="inline-block bg-accent-yellow/10 text-accent-yellow px-4 py-2 rounded-full text-sm font-semibold mb-4">
+              จุดหมายยอดนิยม</div>
+            <h2 class="text-4xl font-bold text-marine">คุณต้องการไปที่ไหน?</h2>
+          </div><button
+            class="text-marine font-semibold hover:text-accent-yellow transition">
+            ดูทุกประเทศ <i class="fa-solid fa-arrow-right ml-2"></i></button>
+        </div>
+        <div class="grid grid-cols-4 gap-6">
+          <div id="destination-card-1" class="group cursor-pointer">
+            <div class="relative h-64 rounded-2xl overflow-hidden mb-4"><img
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/default-placeholder.png"
+                alt="Dubai skyline with Burj Khalifa at sunset, modern cityscape photography"
+                class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-marine/80 to-transparent">
+              </div>
+              <div class="absolute bottom-4 left-4 right-4">
+                <h3 class="text-2xl font-bold text-white mb-1">ดูไบ</h3>
+                <p class="text-gray-200 text-sm">สหรัฐอาหรับเอมิเรตส์</p>
+              </div>
+              <div
+                class="absolute top-4 right-4 bg-accent-yellow text-marine px-3 py-1 rounded-full text-sm font-semibold">
+                เริ่มต้น ฿5,300
+              </div>
+            </div>
+          </div>
+          <div id="destination-card-2" class="group cursor-pointer">
+            <div class="relative h-64 rounded-2xl overflow-hidden mb-4"><img
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/default-placeholder.png"
+                alt="Eiffel Tower Paris at night with lights, romantic cityscape"
+                class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-marine/80 to-transparent">
+              </div>
+              <div class="absolute bottom-4 left-4 right-4">
+                <h3 class="text-2xl font-bold text-white mb-1">ปารีส</h3>
+                <p class="text-gray-200 text-sm">ฝรั่งเศส</p>
+              </div>
+              <div
+                class="absolute top-4 right-4 bg-accent-yellow text-marine px-3 py-1 rounded-full text-sm font-semibold">
+                เริ่มต้น ฿7,100
+              </div>
+            </div>
+          </div>
+          <div id="destination-card-3" class="group cursor-pointer">
+            <div class="relative h-64 rounded-2xl overflow-hidden mb-4"><img
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/default-placeholder.png"
+                alt="Tokyo Japan with Mount Fuji, cherry blossoms and traditional architecture"
+                class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-marine/80 to-transparent">
+              </div>
+              <div class="absolute bottom-4 left-4 right-4">
+                <h3 class="text-2xl font-bold text-white mb-1">โตเกียว</h3>
+                <p class="text-gray-200 text-sm">ญี่ปุ่น</p>
+              </div>
+              <div
+                class="absolute top-4 right-4 bg-accent-yellow text-marine px-3 py-1 rounded-full text-sm font-semibold">
+                เริ่มต้น ฿6,400
+              </div>
+            </div>
+          </div>
+          <div id="destination-card-4" class="group cursor-pointer">
+            <div class="relative h-64 rounded-2xl overflow-hidden mb-4"><img
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/default-placeholder.png"
+                alt="generation timeout"
+                class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-marine/80 to-transparent">
+              </div>
+              <div class="absolute bottom-4 left-4 right-4">
+                <h3 class="text-2xl font-bold text-white mb-1">ซิดนีย์</h3>
+                <p class="text-gray-200 text-sm">ออสเตรเลีย</p>
+              </div>
+              <div
+                class="absolute top-4 right-4 bg-accent-yellow text-marine px-3 py-1 rounded-full text-sm font-semibold">
+                เริ่มต้น ฿8,200
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="testimonials-section" class="py-20 bg-marine">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <div
+            class="inline-block bg-accent-yellow/20 text-accent-yellow px-4 py-2 rounded-full text-sm font-semibold mb-4">
+            คำรับรอง</div>
+          <h2 class="text-4xl font-bold text-white mb-4">ลูกค้าของเราพูดถึงเรา
+          </h2>
+          <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+            เข้าร่วมกับนักเดินทางที่พึงพอใจหลายพันคนที่ไว้วางใจเราในการยื่นวีซ่า
+          </p>
+        </div>
+        <div class="grid grid-cols-3 gap-8">
+          <div id="testimonial-card-1"
+            class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20">
+            <div class="flex items-center mb-4"><i
+                class="fa-solid fa-star text-accent-yellow"></i><i
+                class="fa-solid fa-star text-accent-yellow"></i><i
+                class="fa-solid fa-star text-accent-yellow"></i><i
+                class="fa-solid fa-star text-accent-yellow"></i><i
+                class="fa-solid fa-star text-accent-yellow"></i></div>
+            <p class="text-white mb-6">"บริการที่ยอดเยี่ยมมาก!
+              พวกเขาจัดการวีซ่าธุรกิจของฉันไปสิงคโปร์ด้วยความเป็นมืออาชีพ
+              ได้รับการอนุมัติในเพียง 3 วัน!"</p>
+            <div class="flex items-center"><img
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-2.jpg"
+                alt="ลูกค้า" class="w-12 h-12 rounded-full mr-4">
+              <div>
+                <div class="text-white font-semibold">สมชาย วงศ์สุวรรณ</div>
+                <div class="text-gray-300 text-sm">เจ้าของธุรกิจ</div>
+              </div>
+            </div>
+          </div>
+          <div id="testimonial-card-2"
+            class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20">
+            <div class="flex items-center mb-4"><i
+                class="fa-solid fa-star text-accent-yellow"></i><i
+                class="fa-solid fa-star text-accent-yellow"></i><i
+                class="fa-solid fa-star text-accent-yellow"></i><i
+                class="fa-solid fa-star text-accent-yellow"></i><i
+                class="fa-solid fa-star text-accent-yellow"></i></div>
+            <p class="text-white mb-6">"ทำให้วันหยุดในยุโรปในฝันของฉันเป็นจริง!
+              ทีมงานช่วยเหลือและอดทนกับคำถามทั้งหมดของฉันมาก แนะนำอย่างยิ่ง!"
+            </p>
+            <div class="flex items-center"><img
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-5.jpg"
+                alt="ลูกค้า" class="w-12 h-12 rounded-full mr-4">
+              <div>
+                <div class="text-white font-semibold">วิภาวี ศรีสุข</div>
+                <div class="text-gray-300 text-sm">บล็อกเกอร์ท่องเที่ยว</div>
+              </div>
+            </div>
+          </div>
+          <div id="testimonial-card-3"
+            class="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20">
+            <div class="flex items-center mb-4"><i
+                class="fa-solid fa-star text-accent-yellow"></i><i
+                class="fa-solid fa-star text-accent-yellow"></i><i
+                class="fa-solid fa-star text-accent-yellow"></i><i
+                class="fa-solid fa-star text-accent-yellow"></i><i
+                class="fa-solid fa-star text-accent-yellow"></i></div>
+            <p class="text-white mb-6">"ขอบคุณ MYTHAI24
+              ตอนนี้ฉันกำลังเรียนอยู่ในแคนาดา!
+              พวกเขาจัดการทุกอย่างตั้งแต่ต้นจนจบ คุ้มค่ากับทุกบาท!"</p>
+            <div class="flex items-center"><img
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-8.jpg"
+                alt="ลูกค้า" class="w-12 h-12 rounded-full mr-4">
+              <div>
+                <div class="text-white font-semibold">ธนพล รัตนพงษ์</div>
+                <div class="text-gray-300 text-sm">นักศึกษาต่างชาติ</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="cta-section"
+      class="py-20 bg-gradient-to-r from-accent-yellow to-accent-yellow-light">
+      <div class="max-w-5xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-bold text-marine mb-6">
+          พร้อมที่จะเริ่มต้นการเดินทางของคุณแล้วหรือยัง?</h2>
+        <p class="text-xl text-marine/80 mb-8 max-w-2xl mx-auto">
+          ให้เราจัดการกระบวนการวีซ่าในขณะที่คุณมุ่งเน้นไปที่การวางแผนการผจญภัยของคุณ
+          เริ่มต้นวันนี้!</p>
+        <div class="flex items-center justify-center space-x-4"><button
+            class="bg-marine text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-marine-light transition shadow-lg">
+            สมัครวีซ่าตอนนี้
+            <i class="fa-solid fa-arrow-right ml-2"></i></button><button
+            class="bg-white text-marine px-8 py-4 rounded-lg font-semibold hover:bg-gray-50 transition"><i
+              class="fa-solid fa-phone mr-2"></i>ติดต่อเรา
+          </button></div>
+      </div>
+    </section>
+    <footer id="footer" class="bg-marine-dark text-white py-16">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-5 gap-12 mb-12">
+          <div class="col-span-2">
+            <div class="flex items-center space-x-2 mb-4">
+              <div
+                class="w-10 h-10 bg-gradient-to-br from-accent-yellow to-accent-yellow-light rounded-lg flex items-center justify-center">
+                <i class="fa-solid fa-passport text-marine text-xl"></i></div>
+              <span class="text-2xl font-bold">MYTHAI24</span>
+            </div>
+            <p class="text-gray-400 mb-6">
+              พันธมิตรที่เชื่อถือได้ของคุณสำหรับการดำเนินการวีซ่าที่ไร้กังวลทั่วโลก
+              ทำให้ความฝันในการเดินทางเป็นจริงตั้งแต่ปี 2010</p>
+            <div class="flex items-center space-x-4"><a href="#"
+                class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-accent-yellow hover:text-marine transition"><i
+                  class="fa-brands fa-facebook-f"></i></a><a href="#"
+                class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-accent-yellow hover:text-marine transition"><i
+                  class="fa-brands fa-twitter"></i></a><a href="#"
+                class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-accent-yellow hover:text-marine transition"><i
+                  class="fa-brands fa-instagram"></i></a><a href="#"
+                class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-accent-yellow hover:text-marine transition"><i
+                  class="fa-brands fa-linkedin-in"></i></a></div>
+          </div>
+          <div>
+            <h4 class="font-bold text-lg mb-4">บริการ</h4>
+            <ul class="space-y-2">
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">วีซ่าท่องเที่ยว</a>
+              </li>
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">วีซ่าธุรกิจ</a>
+              </li>
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">วีซ่านักเรียน</a>
+              </li>
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">วีซ่าทำงาน</a>
+              </li>
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">วีซ่าผ่านแดน</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-lg mb-4">บริษัท</h4>
+            <ul class="space-y-2">
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">เกี่ยวกับเรา</a>
+              </li>
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">ทีมงานของเรา</a>
+              </li>
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">อาชีพ</a>
+              </li>
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">บล็อก</a>
+              </li>
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">ติดต่อ</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold text-lg mb-4">สนับสนุน</h4>
+            <ul class="space-y-2">
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">ศูนย์ช่วยเหลือ</a>
+              </li>
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">ติดตามคำขอ</a>
+              </li>
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">คำถามที่พบบ่อย</a>
+              </li>
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">นโยบายความเป็นส่วนตัว</a>
+              </li>
+              <li><a href="#"
+                  class="text-gray-400 hover:text-accent-yellow transition">เงื่อนไขการให้บริการ</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="border-t border-white/10 pt-8 flex items-center justify-between">
+          <p class="text-gray-400 text-sm">© 2025 MYTHAI24 สงวนลิขสิทธิ์</p>
+          <div class="flex items-center space-x-6"><img
+              src="https://storage.googleapis.com/uxpilot-auth.appspot.com/default-placeholder.png"
+              alt="timeout" class="h-8 opacity-60"></div>
+        </div>
+      </div>
+    </footer>
+  
+  <script>
+    (function() {
+      function blockEvent(e) {
+        if (!e) return false;
+        if (typeof e.preventDefault === 'function') e.preventDefault();
+        if (typeof e.stopPropagation === 'function') e.stopPropagation();
+        if (typeof e.stopImmediatePropagation === 'function') e.stopImmediatePropagation();
+        return false;
+      }
+
+      // Block all anchor navigations (including http(s), mailto, tel, hash, fragments)
+      document.addEventListener('click', function(e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        return blockEvent(e);
+      }, true);
+
+      // Block form submissions
+      document.addEventListener('submit', function(e) {
+        return blockEvent(e);
+      }, true);
+
+      // Neutralize programmatic navigation attempts
+      try { window.open = function() { return null }; } catch (_) {}
+      try {
+        var noop = function(){};
+        history.pushState = noop;
+        history.replaceState = noop;
+      } catch (_) {}
+      try {
+        if (window.location) {
+          window.location.assign = function(){};
+          window.location.replace = function(){};
+        }
+      } catch (_) {}
+    })();
+  </script>
+</body>
+
+</html>
